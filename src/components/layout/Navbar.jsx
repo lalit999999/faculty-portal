@@ -7,8 +7,8 @@ import {
 
 const Navbar = ({ isDark, toggleDark, onSectionClick }) => {
   return (
-    <nav className="sticky top-0 z-50 bg-[#001529] text-white shadow-md px-6 py-3">
-      <div className="max-w-6xl mx-auto flex justify-between items-center">
+    <nav className=" top-0 z-50 bg-[#001529] text-white shadow-md px-6 py-3">
+      <div className="flex items-center justify-center max-w-6xl mx-auto flex justify-between items-center">
         {/* Logo Section */}
         <div className="flex items-center gap-3">
           <img
@@ -16,7 +16,6 @@ const Navbar = ({ isDark, toggleDark, onSectionClick }) => {
             alt="NITP"
             className=" w-15"
           />
-
           <div>
             <h1 className="text-sm font-bold leading-none">NIT Patna</h1>
             <p className="text-[10px] uppercase tracking-widest text-blue-400">
